@@ -1,0 +1,18 @@
+name: VzEdit
+version: 1.0.0
+main: com.vz.vzedit.VzEdit
+api-version: "1.16"
+author: Vz
+description: Cofre grande con páginas para guardar items y editar nombre/lore/color por consola.
+commands:
+  vzedit:
+    description: Comando principal de VzEdit
+    usage: /vzedit <open|list|setname|setlore|addlore|clearlore|color|colorpage|reload>
+    aliases: [vze]
+permissions:
+  vzedit.use:
+    description: Permite abrir el cofre
+    default: op
+  vzedit.admin:
+    description: Permite editar nombre, lore y color
+    default: op

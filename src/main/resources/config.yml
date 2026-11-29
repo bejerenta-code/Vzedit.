@@ -1,0 +1,5 @@
+# Cantidad de páginas del cofre (cada página tiene 45 espacios para items)
+pages: 10
+
+# Título del inventario. Placeholders: %page% y %max%
+title: "&8VzEdit &7- Página &f%page%&7/&f%max%"
